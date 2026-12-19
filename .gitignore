@@ -1,0 +1,11 @@
+node_modules/
+
+# Build output
+/dist/
+
+# Local environment variables and API keys
+.env
+.env.*
+
+# Keep the placeholder template; it contains no real key
+!.env.example
